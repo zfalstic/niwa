@@ -1,4 +1,4 @@
-import{$ as e,Q as t,V as n,W as r,g as i,i as a,m as o,p as s,q as c}from"./index-Bg3TxFQ4.js";var l=`${s}
+import{$ as e,Q as t,V as n,W as r,g as i,i as a,m as o,p as s,q as c}from"./index-D9KB9QjD.js";var l=`${s}
 ${i}
 in vec4 aData; in vec4 aAmb; in float aLamp; flat out vec3 vN; flat out int vFace; flat out vec4 vAlbedo; out vec3 vLocal; out vec3 vWorld; out vec4 vAmb;
 void main() { vFace = int(aData.x + .5); vN = normalize(mat3(modelMatrix) * NORMALS[vFace]); vAlbedo = texelFetch(uPalette, ivec2(int(aData.z + .5) >> 4, int(aData.y + .5)), 0); vLocal = position; vec4 w = modelMatrix * vec4(position, 1.); vWorld = w.xyz; vAmb = aAmb; gl_Position = projectionMatrix * viewMatrix * w; }`,u=`${s}
